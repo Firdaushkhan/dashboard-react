@@ -1,0 +1,196 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "d1",
+          "title": "Cloud Account Risk Assessment",
+          "type": "donut",
+          "data": [
+            {
+              "name": "Failed",
+              "value": 1689,
+              "color": "#ef4444"
+            },
+            {
+              "name": "Warning",
+              "value": 681,
+              "color": "#facc15"
+            },
+            {
+              "name": "Not available",
+              "value": 36,
+              "color": "#9ca3af"
+            },
+            {
+              "name": "Passed",
+              "value": 7253,
+              "color": "#22c55e"
+            }
+          ]
+        },
+        {
+          "id": "l1",
+          "title": "Workload Alerts (Trend)",
+          "type": "line",
+          "data": [
+            {
+              "name": "Jan",
+              "value": 12
+            },
+            {
+              "name": "Feb",
+              "value": 18
+            },
+            {
+              "name": "Mar",
+              "value": 9
+            },
+            {
+              "name": "Apr",
+              "value": 24
+            },
+            {
+              "name": "May",
+              "value": 20
+            },
+            {
+              "name": "Jun",
+              "value": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops",
+      "name": "Operations Overview",
+      "widgets": [
+        {
+          "id": "d2",
+          "title": "Compliance Summary",
+          "type": "donut",
+          "data": [
+            {
+              "name": "Failed",
+              "value": 250,
+              "color": "#ef4444"
+            },
+            {
+              "name": "Warning",
+              "value": 120,
+              "color": "#facc15"
+            },
+            {
+              "name": "Not available",
+              "value": 10,
+              "color": "#9ca3af"
+            },
+            {
+              "name": "Passed",
+              "value": 1420,
+              "color": "#22c55e"
+            }
+          ]
+        },
+        {
+          "id": "l2",
+          "title": "Deployments Over Time",
+          "type": "line",
+          "data": [
+            {
+              "name": "Jan",
+              "value": 20
+            },
+            {
+              "name": "Feb",
+              "value": 30
+            },
+            {
+              "name": "Mar",
+              "value": 25
+            },
+            {
+              "name": "Apr",
+              "value": 40
+            },
+            {
+              "name": "May",
+              "value": 35
+            },
+            {
+              "name": "Jun",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "name": "Sales Metrics",
+      "widgets": [
+        {
+          "id": "d3",
+          "title": "Revenue Risk Assessment",
+          "type": "donut",
+          "data": [
+            {
+              "name": "Failed",
+              "value": 90,
+              "color": "#ef4444"
+            },
+            {
+              "name": "Warning",
+              "value": 45,
+              "color": "#facc15"
+            },
+            {
+              "name": "Not available",
+              "value": 5,
+              "color": "#9ca3af"
+            },
+            {
+              "name": "Passed",
+              "value": 860,
+              "color": "#22c55e"
+            }
+          ]
+        },
+        {
+          "id": "l3",
+          "title": "Monthly Revenue Trend",
+          "type": "line",
+          "data": [
+            {
+              "name": "Jan",
+              "value": 12000
+            },
+            {
+              "name": "Feb",
+              "value": 15000
+            },
+            {
+              "name": "Mar",
+              "value": 14000
+            },
+            {
+              "name": "Apr",
+              "value": 17000
+            },
+            {
+              "name": "May",
+              "value": 16000
+            },
+            {
+              "name": "Jun",
+              "value": 18000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
